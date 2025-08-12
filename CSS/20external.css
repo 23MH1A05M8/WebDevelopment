@@ -1,0 +1,36 @@
+.para{
+    color: red;
+}
+.para-1{
+    color: magenta;
+}
+.para{
+    color: rgb(255,0,0);
+}
+.para-1{
+    color: rgb(0,0,0);
+}
+.para{
+    color:rgb(255,255,255);
+}
+.para-1{
+    color: rgb(255,0,0,1);
+}
+.para{
+    color:#000000;
+}
+.para-1{
+    color: #0000ff;
+}
+.para{
+    color:#00f;
+}
+.para-1{
+    color: #583452;
+}
+.para{
+    color:hsl(40,50%,50%);
+}
+.para-1{
+    color:hsl(300, 100%, 60%) ;
+}

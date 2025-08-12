@@ -1,0 +1,85 @@
+<html>
+    <head>
+        <style>
+            body{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100svh;
+                gap: 30px;
+                /* background-color: rgb(204, 228, 187); */
+            }
+            /* .inputfelid{
+                
+            } */
+            .clock{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                height: 250px;
+                width: 250px;
+                border: 20px solid silver;
+                border-radius: 50%;
+                box-shadow: 0px 10px 30px;
+                gap: 10px;
+               
+            }
+            .mat{
+                display: flex;
+                align-items:center;
+                flex-direction: column;
+                font-size: 30px;
+                /* border: 1px solid black; */
+                
+            }
+            .timer{
+                display: flex;
+                justify-content: center;
+                align-items: center; 
+            }
+            .minute,.second{
+                /* padding: 5px; */
+                display: flex;
+                justify-content: center;
+                align-items: center; 
+                margin: 5px;
+                width: 50px;
+                height: 50px;
+                background-color: rgb(226, 220, 220);
+               
+                font-size: 40px;
+            }
+            .col{
+                font-size: 50px;
+            
+            }
+           
+        </style>
+    </head>
+    <body>
+        <div class="inputfelid">
+            <!-- <input type="text"> -->
+            <div class="clock"> 
+                <div class="mat">TIMER </div>
+                    <div class="timer">
+                        <div class="minute"></div>
+                        <div class="col">:</div>
+                        <div class="second"></div>
+                    </div>  
+            </div>
+       </div>
+        <script>
+            var time=1380;
+            var Timer=setInterval(function(){
+                time=time-1;
+                document.getElementsByClassName("minute")[0].innerText=parseInt(time/60);
+                document.getElementsByClassName("second")[0].innerText=time%60;
+
+            },1000);
+            setTimeout(function(){
+                clearInterval(Timer)
+            },1380000);
+        </script>
+    </body>
+</html>

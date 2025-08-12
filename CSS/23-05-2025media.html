@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body{
+                width: 100%;
+                height: 100svh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: white;
+                text-align: justufy;
+            }
+            .demo{
+                width: 200px;
+                height: 200px;
+                background-color: blue;
+            }
+            /* @media(min-width:768px){
+                .demo{
+                    background-color: red;
+                }
+            }  */
+
+             /* @media(max-width:600px){
+                .demo{
+                    background-color: magenta;
+                }
+            } */
+            @media(max-width:768px) and (min-width:808px){
+                .demo{
+                    background-color: red;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="demo"></div>
+    </body>
+</html>

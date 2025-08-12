@@ -1,0 +1,294 @@
+FSD with ReactNative  -- Web development
+
+                      HTML  CSS JS React node JS  MongodB
+                      Bootstrap/ [GSap] --  Animation
+                     --- Mobile App Development --- React Native
+
+igloo inc.
+lusion.co
+
+Hyper 
+-- Navigation
+-- dynamic structure
+
+text 
+-- data
+
+markup
+-- good structure
+
+language
+-- syntax
+
+HTML -- output -- Web pages 
+compiler -- web browsers 
+-- chrome, safari, edge
+run -- 
+editor 
+-- text document
+-- visual studion
+-- sublime
+-- googleIDX
+
+After compilation Html is converted into Unicode format UTF - 8
+
+MongoDB developer
+Cisco badges
+Js1
+Js2
+
+Iship1 -- 1st week of August
+Iship2 -- october
+Project Space -- April/May of 2026
+
+Go to Extentions
+Search Live server
+Do not click on the extension and click on settings icon present
+In place of default web browser it is set to null
+Change it to chrome 
+
+HTML is not a programming language -- No loops, variables, conditions etc
+It is a markup language -- Well structured tag elements
+
+Syntax:
+< property> content </property> ---> complete tag
+<></> ---> Empty fragments 
+<> --> opentag
+</> --> closed tage
+
+We can build the skeleton of webapage
+
+webpage -- human
+-- html -- skeleton
+-- CSS  -- muscles
+-- Js   -- nervous system
+
+Webpage divided into two parts
+1. head --> webage information in head part
+2. body --> webpage content loaded into body part
+
+1. Head section
+--> title/ webpage Info
+--> give stylings
+--> connect javascript
+--> favicons
+
+2. body
+--> h1 -- The biggest heading that can be seen --> predefined property
+<p> --> paragraph tag
+<b> --> bold 
+<u> --> underline
+<i> --> italic
+<center> --> center tag
+<sup> --> superscript
+<sub> --> subscript
+<div> --> division tag --> Used to divide the specific content from the whole content
+<mark> --> to highlight the content with a marker using color
+<hr/> --> to separate using a line in the entire webpage --> self closing tag
+<br/> --> to separate the lines in a paragraph and give a new line
+
+<marquee> --> movement --> It will give predefined animated scrolling
+---> It is in default scrolls from Right to left
+---> We can provide the direction if we want to change the direction to left to right
+
+Attributes ---> It provides additional information to html tags
+Syntax:   <opentag [(attribute info) ] > content </closedtag>
+Ex: <marquee direction = "right"> Welcome </marquee>
+
+Attributes of marquee tag
+direction --> right, left, up, down
+height --> notation is px 
+bgcolor --> any predefined colors or give the color in RGB notation
+loop --> by default it is infinite, we can provide the number of times the conent should scroll
+scrollamount --> It should be the amount of pixels it scrolls per unit time. It is basically the speed of the content which scrolls 
+
+anchor tag ---> gives links as output
+Syntax: <a href = "destination address"> content </a>
+where href = hyper reference which means destination address
+Attributes of anchor tag
+href ---> specifies the destination address
+target="_blank" --->  navigates the link into the new tab rather than the tab your webpage present
+target = "_self" ---> The link opens in the same tab where your webpage is present
+
+image tag ---> Used to display image in the webpage
+It is a self closing tag
+Syntax: <img src = "path_image" />
+
+Source Attribute
+src = path
+moving forward = /f2/f3/myimage.png
+moving backward = ./myimage.png or ../myimage.png or ../../myimage.png
+./ for accessing files int the same folder of your html file
+../ for accessing files in the folder just before your html file folder
+../../ two folders away from your html folder
+../../../ three folders away from your html folder
+Types of Path:
+--Absoulute
+--
+
+Alternate Attribute
+alt = "Image Crashed" ---> If the path given in src is not correct then the text present in alt will be displayed
+
+Types of lists
+Syntax: <li> Apple </li>
+li - list item
+1. Ordered List --> 
+--It gives ordered data 
+--Arranges the items based on priorities
+--It has numerical indication
+Syntax: <ol>
+		<li> Apple </li>
+		<li> Grape </li>
+		<li> orange </li>
+	</ol>
+output:
+	1. Apple
+	2. Grape
+	3. orange
+2. Unordered List --> 
+--It has no order 
+--They have no priority
+--It has no numerical indication
+Syntax: <ul>
+		<li> Apple </li>
+		<li> Grape </li>
+		<li> orange </li>
+	</ul>
+output:
+	*apple
+	*grape
+	*orange
+3. Description List
+Syntax:
+	<dl> -- description list
+		<dt> xyz </dt> -- description type
+		<dd> pqr </dd> -- description data
+	</dl
+
+Attributes of Lists
+ol
+-- type = "A" "a" "I" "i" default - "1" -- changes the type from numbers to letters and roman numbers
+-- start -- starts from any numerical value
+ul
+-- type = "circle" "square" "none" default - "disc" -- changes the type from disc to different shapes 
+
+Tables
+-- Demonstrate the data in the table format
+Syntax: <table> </table>
+-- Table is made with bunch of rows and each row is made of data cells
+collection of table data is table row
+collection of table rows forms a table
+<tr> --> table row
+<td> --> table data
+<th> --> To highlight the table header
+<thead> --> table header 
+--The first row where the table info is present it is considered as the table header 
+<tbody> --> table body
+--The remaining rows other than thead part in the table
+
+table attributes:
+--- border --> Where you can give the width of the border of the table
+th/td attributes:
+--colspan-- It specifies the number of cells/columns you should combine in right direction
+-If you are combining the columns in this direction: "--->" Then we should use columnspan i.e colspan
+--rowspan-- It specifies the number of cells/rows you should combine in downward direction
+- If you are combining the rows in "downward" direction Then use rowspan
+
+Forms
+
+Forms id useful to take inputs from the user
+
+Tags: 
+- <input/> --> Self closing tag
+--- Main purpose of this tag is to get the data from the user
+- <label> --> It specifies the kind of data you need to enter in text area Ex: Username
+- <textarea> --> For larger text
+- <form>
+You can specify multiple options using dropdown box 
+- <select>
+- <option> 
+--> selected --> selects the option by default
+--> disabled --> It shows the option but you cannot select the disabled option
+
+Attributes:
+
+- type="text" --> Specifies the type of the data
+---- text--Allows any kind of text and takes input as a string
+---- number-- Allows only numbers and character "e" 
+---- password--Allows any type of text but allows privacy and do not show the text to anybody
+---- radio-- Allows unique selection to the user group all the radio's using "name" attribute and give same name for every radio button
+---- checkbox-- Allows multiple selection to the user
+---- date, month, week
+---- file--Allows you to choose a file which is present in your system
+---- color--Allows you to choose colors easily
+---- range--Allows you to choose a specific value in the given range
+---- submit-- It checks all the validations and check whether the data provided fits in all the restrictions made
+---- reset-- It resets the whole form 
+
+- placeholder --> Specifies what text to enter in the text area but it is shown inside the box
+- maxlength --> Restricts the user to enter only maxlength characters
+- minlength --> Minimum there should be minlength characters
+- min, max --> For type number we use min & max instead of minlength and maxlength 
+- required --> It makes the field compulsory
+
+Tags are divided into
+
+1. Block Elements
+- Every time you use Block Elements it start in the newline
+- It takes the entire space whether it is occupied with characters or not
+- Example <p>, <h1>
+2. Inline Elements
+- The arrangement of elements is in line
+- It occupies the space which is only required
+- Example image tag, span
+
+Media Tags
+- media--data
+In data
+i) visual
+- videos - primary data
+-- Syntax: - <video> <source src="" /> </video>
+- websites/jpeg - Embedded format data --> youtube/Instagram or social media videos 
+-- Syntax: <iframe src="" > </iframe> 
+ii) audio - secondary data
+- <audio> <source src="" type="" /> </audio>
+iii) text format
+
+Semantic Elements
+- These are same as HTML Tags
+- All Semantic tags are Block Elements
+Component tags of semantic tags
+- header -> logo, heading
+- nav -> home, about, contact
+- main -> For the main content of the webpage
+- section -> sports, movies, ....
+- article -> location
+Benifits
+1. SEO - Search Error Optimization
+2. Makes easier for Reader to read
+
+Elements/Icons
+1. Entities
+- Syntax: &;
+2. Symbols - Extra Information
+3. Emojies --> Feelings or expressions
+
+
+Stylings
+Primary
+1. Colors - applying
+2. Background setting
+3. Shapes
+4. Effects
+5. Positioning
+6. Animations
+7. Responsiveness
+
+Secondary 
+1. Spacing
+2. Transformation
+3. Pseudo elements, classes 
+
+Website Divisions
+
+Design ---> Development ---> Deployment

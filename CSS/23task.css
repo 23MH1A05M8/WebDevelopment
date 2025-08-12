@@ -1,0 +1,19 @@
+.parent{
+    width: 500px;
+    height: 500px;
+    border: 10px solid red;
+    border-bottom-left-radius:300px;
+    border-bottom-right-radius: 300px;
+    border-bottom-style:dashed ;
+    border-bottom-color: magenta;
+    border-top-color: violet;
+    border-left-color:blue;
+    
+}
+.child{
+    width: calc(100% - 50%);
+    height: calc(100% - 50%);
+    border: 3px solid green; 
+    border-radius: 250px;
+    background-color: yellowgreen;
+}

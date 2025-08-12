@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kunisetty Hadassa | Visiting Card</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      /* background: #eaf2ff; */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100svh;
+      
+    }
+
+    .grandparent{
+      perspective: 200px;
+    }
+    .parent{
+      width: 700px;
+      height: 330px;
+      border: 2px solid black;
+      border-radius: 20px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 2s linear;
+    }
+    .parent:hover{
+      transform: rotateY(180deg);
+    }
+    .front{
+      position: absolute;
+      top: 0px;
+      /* transform:rotateY(180deg) ; */
+      border-radius: 20px;
+      backface-visibility: hidden;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(to right, #6dd5fa, #2193b0);
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      width: 700px;
+      height: 330px;
+      color: #fff;
+      /* overflow: hidden; */
+    }
+
+    .top-section {
+      display: flex;
+    }
+
+    .photo-section {
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 20px;
+      width: 35%;
+    }
+
+    .photo-section img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .fsd {
+      font-weight: bold;
+      font-size: 0.95rem;
+      text-align: center;
+      background: rgba(255,255,255,0.15);
+      padding: 6px 12px;
+      border-radius: 10px;
+    }
+
+    .info-section {
+      padding: 30px 25px 10px;
+      flex: 1;
+    }
+
+    .name {
+      font-size: 1.8rem;
+      font-weight: bold;
+      margin-bottom: 8px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    }
+
+    .first-name {
+      color: #ffeb3b; /* Light blue */
+    }
+
+    .last-name {
+      color: #ffeb3b; /* Yellow */
+    }
+
+    .role, .college {
+      font-size: 1rem;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    .role {
+      color: #ffe082;
+    }
+
+    .college {
+      color: #ffe082;
+    }
+
+    .info {
+      margin: 10px 0;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .info i {
+      color: #ffe082;
+    }
+
+    .social-icons {
+      margin-top: 14px;
+    }
+
+    .social-icons a {
+      color: white;
+      margin-right: 15px;
+      font-size: 1.3rem;
+      transition: color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ffd54f;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 12px 15px 20px;
+      font-style: italic;
+      font-size: 0.95rem;
+      font-weight: 500;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      margin-top: 10px;
+    }
+
+    .back{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #ffd54f;
+      width: 700px;
+      height: 330px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      position: absolute;
+      top: 0px;
+      backface-visibility: hidden;
+      transform: rotateY(180deg);
+
+    }
+   
+  </style>
+</head>
+<body>
+  <div class="grandparent">
+    <div class="parent">
+      <div clas="front">
+        <div class="card">
+          <div class="top-section">
+            <div class="photo-section">
+              <img src="./thubphoto.jpg" alt="Kunisetty Hadassa">
+              <div class="fsd">FSD Trainee @ Technical Hub</div>
+            </div>
+            <div class="info-section">
+              <div class="name">
+                <span class="first-name">Kunisetty</span> <span class="last-name">Hadassa</span>
+              </div>
+              <div class="role">B.Tech CSE </div>
+              <div class="college">Aditya College of Engineering & Tech</div>
+      
+              <div class="info"><i class="fas fa-phone"></i> +91-XXXXXXXXXX</div>
+              <div class="info"><i class="fas fa-envelope"></i> 23MH1A05M8@acoe.edu.in</div>
+              <div class="info"><i class="fas fa-map-marker-alt"></i> Manyapuratla, Nathavaram, Andhra Pradesh</div>
+              <div class="info"><i class="fas fa-bullseye"></i> Aspiring Software Engineer</div>
+      
+              <div class="social-icons">
+                <a href="https://linkedin.com/in/yourprofile" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/yourgithub" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://twitter.com/yourtwitter" target="_blank"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="footer">“Focused, Passionate & Ready to Learn”</div>
+        </div>
+      </div>
+      <div class="back">
+          Name:Hadassa
+      </div>
+</div>
+</div>
+</body>
+</html>

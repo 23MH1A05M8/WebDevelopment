@@ -1,0 +1,46 @@
+.heading{
+    /* border:2px dashed green; */
+    border-color: red;
+    border-style: groove;
+    border-width: 5px;
+}
+.heading-1{
+    border-top:1px;
+    border-top-color:red;
+    border-top-style:solid ;
+
+    border-right: 3px;
+    border-right-color: green;
+    border-right-style: dotted;
+
+    border-left: 6px;
+    border-left-color: black;
+    border-left-style: groove;
+
+    border-bottom: 12px;
+    border-bottom-color: yellow;
+    border-bottom-style: dashed;   
+}
+.heading-2
+{
+    border: 5px solid red;
+    border-radius: 50px;
+}
+.heading-3{
+    width: 100px;
+    height: 100px;
+    border: 3px solid red;
+    border-top-right-radius: 30px;
+    border-top-left-radius:10px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius:10px ;
+}
+.parent{
+    width: 500px;
+    height: 500px;
+    border: 5px solid red;
+}
+.child{
+    width: 50%;
+    border: 5px solid green;
+}

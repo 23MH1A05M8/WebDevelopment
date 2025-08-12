@@ -1,0 +1,83 @@
+<html>
+    <head>
+        <style>
+            .demo1{
+                width: 150px;
+                height: 150px;
+                background-color: black;
+                animation-name: Myanimation;
+                animation-duration: 4s;
+                animation-iteration-count: infinite;
+                /* animation-delay: 2s; */
+                /* animation-direction: alternate; */
+                animation-timing-function: ease-in;
+
+
+                /* animation: myanimation 3s ease-in 1s infinite alternate; */
+              /* 1-animation name,2-duration 3-timing functin 4- 
+              delay 5- iteration 6- direction */
+                position: relative;
+            }
+            .demo2{
+                width: 150px;
+                height: 150px;
+                background-color: rgb(49, 32, 197);
+                animation-name: Myanimation;
+                animation-duration: 4s;
+                /* animation-delay: 2s; */
+                animation-iteration-count: infinite;
+                
+                animation-timing-function: ease-out;
+                position: relative;
+            }
+            .demo3{
+                width: 150px;
+                height: 150px;
+                background-color: rgb(77, 192, 54);
+                animation-name: Myanimation;
+                animation-duration: 4s;
+                animation-iteration-count: infinite;
+                animation-timing-function: ease-in-out;
+                position: relative;
+            }
+            .demo4{
+                width: 150px;
+                height: 150px;
+                background-color: rgb(221, 67, 28);
+                animation-name: Myanimation;
+                animation-duration: 4s;
+                animation-iteration-count: infinite;
+              
+                animation-timing-function: ease;
+                position: relative;
+            }
+            @keyframes Myanimation {
+                from{
+                    /* background-color: black; */
+                    left: 0px;
+                    /* border-radius: 0px; */
+                }
+                to{
+                    /* background-color: red; */
+                    left: 400px;
+                    /* border-radius: 75px; */
+                }
+                 /* 0%{
+                    background-color: black;
+                 }
+                 50%{
+                    background-color: red;
+                 }
+                 100%{
+                    background-color: blue;
+                 } */
+            }
+        </style>
+    </head>
+    <body>
+        <div class="demo1"></div>
+        <div class="demo2"></div>
+        <div class="demo3"></div>
+        <div class="demo4"></div>
+    </body>
+</html>

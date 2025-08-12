@@ -1,0 +1,671 @@
+ CSS       
+-----------|
+
+
+STYLINGS
+---------
+1.COLORS-applying
+2.Background setting
+3.Shapes
+4.Effects
+5.positioning
+6.Animations
+7.Responsivenes
+
+19|05|2025
+
+STYLES
+-------
+INLINE-
+INTERNAL-
+EXTERNAL-
+
+20|05|2025
+
+SELECTORS
+-----------
+1. *   --->Universal Selector
+
+syntax:-  
+ <style>
+            *{
+                margin:0;
+                padding: 0;
+            }
+
+2.(.)---->Class
+
+Syntax:-
+--------
+
+<p class="My heading"> Hello</p>
+<p class="My para"> Hello</p>
+
+          
+3.(#)---->Id
+4.Group h,p,div,.name
+5.Nested Selector  ->(By giving Space like ->) div p{}
+6Tag/Element
+
+21|05|2025
+-----------
+
+CSS COLORS
+-----------
+googleSearch-colorpicker
+
+websites ->1.colors(Visual design)
+ 	   2.Brand Identity
+	   3.Readability
+
+3 ways to define colors in css
+
+1.named colors-147 colors
+2.rgb/rgba
+	red,green and blue(RGB)
+	rgb(0,0,0)
+	Individual parameter(0-255)
+black-(0,,0,0)
+white-(255,0,0,0)
+
+rgba
+a->alpha=transparency(0.0-1.0)
+
+
+3.hex/hexa
+
+16 values(0-15)
+
+0-0
+1-1
+2-2
+3-3
+4-4
+5-5
+6-6
+7-7
+8-8
+9-9
+10-a
+11-b
+12-c
+13-d
+14-e
+15-f
+
+color:#000000(black)
+first-00-red
+     -00-green
+     -00-blue
+
+
+4.hsl/hsla
+
+h->hue(0-360 degrees)
+s->saturation(0-100 percentage)
+l-light(0-100 percentage)
+
+
+CSS TEXTS
+----------
+
+text color
+----------
+text alignment--->text-align(left,right,center,justify),text-align-last(left,right,center,justify),direction(ltr,rtl)
+
+
+text decoration
+--------------
+1.text-decoration-line(line-through,underline,overline)
+2.text-decoration-color->(red,)
+3.text-decoration-style->(solid,dotted,dashed)
+4.text-decoration-thickness->(2px,3px,4px)
+5.text-decoration- (short hand prperty)
+
+22|05|2025
+----------
+
+text transformation
+------------------
+	1.text-transform :uppercase;
+	text--->uppercase
+	text--->lowercase
+	text--->captilize
+
+text spacing
+------------
+1.text spacing
+2.word spacing
+3.line height
+4.text indent
+
+text shadow
+-----------
+
+
+
+
+23|05|2025
+----------
+
+
+UNITS
+-----
+
+
+1 pixels=1.333 points
+1 inches= 96 px
+1 pt=1.333px
+
+Relative notations(%)
+----------------
+1.1 rem=16%from parent
+2.em
+
+Absolute Notations
+-------------------
+1.pixels-->PX
+2.inches--->IN
+3.pt-->POINTS
+
+[W,H]-->HEIGHT
+ |
+WIDTH
+
+
+
+BORDER
+------
+
+border  :           -  -  -
+border width-
+------------
+px
+pt
+in
+
+
+border style
+---------
+solid
+dotted
+dashed
+grovee
+
+
+border color
+------
+red,green
+hexa decimal
+rgb
+
+
+
+
+24|05|2025
+----------
+INTERNAL spacing
+----------------
+PADDIG->The space between the text and border is 
+		called padding.
+		their is a four spacing
+		1.top
+		2.left
+		3.right
+		4.bottom
+
+padding: xpx
+
+		it applies x pixels in all four sides.
+
+padding:x px y px
+	it applies x pixels on top and bottom and y pixels on
+	left and right.
+
+EXTERNAL spacing
+-----------------
+
+MARGIN->the space between the two frames.
+
+
+
+BACKGROUNDS:
+------------
+
+background-color:
+background-img:url(");
+
+3 cases
+-----
+1.div==img
+2.+div   -img
+3.-div    +img
+
+for both second and third case we use |background-Size| property to strench according to 
+to the div size
+
+if div size and img size both are same is ok
+but
+if div size is 400px;
+		400px
+and img size is 200px;
+		200px;
+then there empty space
+
+
+
+
+
+26|05|2025
+----------
+
+
+Positions
+-----------
+1.Relative  -> 
+
+2.Absolute
+3.Fixed
+4.static
+5.sticky
+
+syntax: property:value
+
+
+
+
+
+
+
+
+28|05|2025
+--------
+
+GRADIENTS
+---------
+
+->Fading or changing from color to color.
+->it shows a linear version while changing.
+
+TYPES
+-----
+1.Linear Gradient     
+2.radial Gradient
+3.conic gradient
+
+
+1.Linear Gradient   ->in this we mention a direction  
+----------------
+minimum 2 colors : format L.g(red,black)
+
+linear-gradient(  )-> Any number of parameters
+linear-gradient( directions,c1,c2...... )
+		|
+u apply- to top
+	 to bottom
+	 to left
+	 to right
+for diagonals -to top right
+		top left
+		bottom right
+		
+Radial Gradient 
+---------------
+
+ -> in this there is no direction it has a 360 cover like a circle
+->but in these we mention a percentage where the color is started.
+
+-> in these we can mention how many times colors will repate.
+
+-> it means we give colors red,green then it will display like red,green and red,green,red green etc;
+
+syntax: radial-gradient(c1 10%,c2......cn);
+
+
+CONIC 
+------
+
+Syntax:background-image: conic-gradient(at 30% 20%, red,green,black,yellow);
+
+->it applies gradient in a clock wise direction.
+-> it covers the 360 degrees
+
+
+SHADOWS
+--------
+
+BOX-SHADOWS: 5 parameters
+
+1. x-offset  -> the shadow will move towards horizontally
+
+2.y-offset  -> the shadow will move towards vertically
+
+3. blurness
+
+4.spreding
+5.color of shadow
+
+
+
+syntax: box-shadow: (30px 30px 10px 0px  black);
+
+30px- x -axis shadow
+30px-y-axis shadow
+10px-blurness
+0px-spreding
+black-color
+
+
+AND TEXT SHADOW their is a only 4 parameters.
+spreding is not there.
+
+
+
+29|05|2025
+----------
+
+priorities:
+----------
+inline is higher priority then the internal
+internal is higher priority then the external
+internal and external priority is based on the arrangement.
+
+Inline > internal > external
+
+!important  ->decorator
+--------
+
+!important>Inline > internal > external
+
+
+ <style>
+            h1
+            {
+                color: yellow !important;
+            }
+        </style>
+        <body>
+            <h1 style=color: red>THUB</h1>
+        </body>
+
+here the output is yellow is !important is not their then the output is red.
+
+
+
+   CDN
+  -----
+C->CONTENT
+D->Delivery
+N->Network
+
+
+ICONS
+------
+iint html there is a direct icons
+1.font icons
+2.ion icons
+other et...
+ 
+by using CDN links we use that service.
+
+
+30|05|2025
+----------
+
+COMBINATORS   - some sort of elements in nno-time
+-----------
+   |
+  custom selection
+
+TYPES
+----
+1." "   ->it a space 
+-> it selects all the childs inside the parent which had to modifed
+
+syntax:
+parent child/decentant/upto level n{
+	color: ;
+}
+example:
+div p{
+
+}
+
+2. ">" ->select all the childs which are in (direct to parent) first level
+
+syntax:
+parent>child/decentant/upto level n{
+	color: ;
+}
+example:
+div>p{
+
+}
+
+3."+" :-> select all 
+4.~
+
+
+1.hover
+2.active
+
+
+31|05|2025
+----------
+
+flex
+-----
+  |
+  90% Responsivenes
+
+laptop,mobile,
+
+->flex is value->display
+
+grid:
+-----
+
+ justify-content: row;
+ align-items: column; 
+ flex direction as column  if item placed in a top center
+ justify-content: value- start
+ align-items:center
+
+
+
+10/06/026
+-----------
+
+Animations
+----------
+
+12|06|2025
+----------
+
+Transforms : to move a objext
+----------
+Translate:
+
+to left or right=x-axis(Translatex)
+
+syntax:
+to right: translateX(+ve)
+to left: translatex(-ve)
+
+up or down= y- axis(Translatey)
+
+syntax:
+to up: translateY(+ve)
+to down: translateY(-ve)
+
+
+skew:
+------
+
+transform: skewX(-50deg); */
+                transform: skew(50deg,25deg);
+
+scale:   zoom
+------
+it simple accepts the the scale values.
+
+scale (1)  --> scale(2)
+
+rotates
+-------
+2D rotates: x -axis
+			y- axis
+			z- axis
+syntax: transform: rotateX()
+
+transform matrix:
+-----------------
+
+matrix(a,b,c,d,e,f)
+
+a-scaleX
+b- skewY
+c-skewX
+d-scaleY
+e-translateY
+f-translateY
+
+TRANSFORMATIONS
+
+-> It changes the state of the item
+-> It gives the movement of the objects
+-> To attain transformations we need four things
+
+1. Translations
+
+-> translateX(right(+ve), left(-ve)) 
+-> translateY(bottom(+ve), up(-ve))
+-> transform : (translateX() or translateY())
+-> transform : translate(X, Y)
+-> It accepts absolute values negative or positive in (pixels, inches)
+
+2. Skewness
+
+-> It is folding things
+-> You can change the shape of the square or rectangle to rhombus or diamond by changing the angles of the shapes
+-> If it is +ve x then it changes the bottom left angle and the shape tilts towards left
+-> If it is -ve x then it changes the bottom right angle and the shape tilts towards right
+-> If it is +ve y then it changes the angle of top left corner
+-> If it is -ve y then it changes the angle of top right corner
+-> The value should be given in degrees
+Syntax : transform : skewX(45 deg)
+Syntax : transform : skewY(45 deg)
+Syntax : transform : skew(x, y) --> skew(40deg, 30deg)
+
+3. Rotations
+
+-> It helps to rotate the objects
+-> It accepts values as degrees
+-> rotateX( ) --> In x-axis rotation it reduces the height 
+-> It rotates in vertical direction
+-> rotateY( ) --> In y-axis rotation it reduces the width
+-> It rotates in horizontal direction
+-> rotateZ() --> In z-axis rotation it will show the front view of the rotation instead of side view
+
+4. Scaleness
+
+-> It is used to zoom any kind of html element
+-> By default scale is 1, it is original 
+-> As you increase the scale value it's size gets doubled
+-> As you decrease the scale value it's size gets halved
+-> scaleX() --> It will apply only for the width and the height remains unchanged
+-> scaleY() --> It will apply only for the height and the width remains unchanged
+-> scale() --> It will be applied for both width and height
+Syntax : scaleX(2)
+Syntax : scaleY(2)
+Syntax : scale(2)
+
+-> transform : matrix(scaleX, skewY, skewX, scaleY, translateX, translateY) - (SP)
+
+14|06|205
+-----------
+
+Animations:
+
+
+16|06|2025
+----------
+
+ movement
+ -----------
+ 1.straight path
+ 
+ 2.circular path:
+ --------------
+ transform: rotateZ(360deg) translateX(100px)
+
+
+Movement
+
+-> In movement you can able to move in two directions
+-> straight line, circular path
+-> In circular path we have two properties translate and rotate
+-> To rotate anything in the circle we want radius which is translate property 
+-> And to rotate it in the circular path rotate
+-> The center point of the circularpath is the original position of the div
+Syntax : transform : rotate(360deg) translate(100px)
+
+3D TRANSFORMATIONS 
+
+-> If you add z-axis along with x and y axis then it is said to be a 3d transformation
+-> By default all the transform properties will be done in 2d
+-> To make them perform rotations in 3d you should add the property called transformation-style: (preserve-2D, preserve-3D)
+-> By default it is in preserve-2D you have to make it preserve-3d if you want to make the rotation 3d
+-> You should be apply this property to the parent not for the child
+
+-> To regulate the feel of 3d effect you can give the property called "perspective"
+-> It's value starts from 0px and goes to infinite
+-> Lower the perspective the higher the 3d effect
+Syntax:perspective:100px; -> give to the parent
+
+-> You can give the transformation origin position with respect to the parent
+-> By default it will start the animation or rotation from the center of the parent
+-> But you can regulate the origin of the animation with the property perspective-origin : (left, top, bottom, right, center) -> give to the parent
+-> If you are using rotateY then use top, bottom. The values left and right will have negligible effect 
+-> If you are using rotateX then use left, right. The values top and bottom will have negligible effect
+
+
+
+
+
+18|056|2025
+-----------
+
+Transitions
+-----------
+
+1.it is a like a animation
+-> but animation is a temporary change
+-> Transition is a permenat change.when javascript added
+->otherwise it acts like animation temporary change.
+
+Syntax:
+------
+transition-property:width;
+transition-duration:2s
+
+transition:(width) 100px-200px
+
+
+-> Javascript + transition ---> fixed changes
+
+
+
+
+23|06|2025
+===========
+
+
+pixels->1440px
+
+desktop->1440px
+laptop->1024px
+tablet->768px
+	->420px
+mobile->320px
+	->375px

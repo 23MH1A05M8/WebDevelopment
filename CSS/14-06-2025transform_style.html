@@ -1,0 +1,56 @@
+<html>
+    <head>
+        <style>
+            body{
+                background-color: black;
+                display: flex;
+                height: 2000px;
+                width: 2000px;
+                justify-content: center;
+                align-items: center;
+                overflow: hidden;
+            }
+            .parent{
+                transform-style: perserver-3d;
+                perspective:100px;
+                /* transform-origin: bottom; */
+                /* perspective-origin: left; */
+                /* perspective-origin: right; x-axis */
+                /* perspective-origin: bottom; */
+                /* perspective-origin: top y-axis; */
+                height: 300px;
+                border: 1px solid white;
+               
+            }
+            .child{
+                width: 300px;
+                height: 300px;
+                background-color: red;
+                color: white;
+                text-align: justify;
+                padding: 10px;
+                transform: rotateX(20deg);
+                transform: rotateX(100deg);
+                transform-origin: -10px 300px;
+                animation-name: myanimation;
+                animation-duration: 9s;
+                animation-iteration-count: infinite;
+            }
+            @keyframes myanimation{
+                0%{
+                    transform: rotateY(0deg);
+                }
+                100%{
+                    transform: rotateY(360deg);
+                }
+            }
+           
+        </style>
+    </head>
+    <body>
+        <div class="parent">
+            <div class="child">THUB</div>
+        </div>
+       
+    </body>
+</html>

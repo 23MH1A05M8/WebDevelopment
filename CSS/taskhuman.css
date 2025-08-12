@@ -1,0 +1,551 @@
+
+body{
+   height: 100vh;
+   display:flex ;
+   justify-content: center;
+   align-items: center;
+   background-color: silver;
+}
+.human{
+    position: relative;
+    width: 400px;
+    height: 1000px;
+}
+.face{
+width: 200px;
+height: 200px;
+background-color: #FFE0BD;
+border-radius: 50%;
+border: 1px solid black;
+position: absolute;
+top: 60px;
+left: 50%;
+transform: translateX(-50%);
+z-index: 4;
+}
+.hair{
+background-color: black;
+z-index: 3;
+width: 250px;
+height: 200px;
+border-radius: 50%;
+position: absolute;
+top: 10px;
+left: 50%;
+transform: translateX(-50%);
+}
+.eyebrow1{
+background-color: black;
+height: 10px;
+width: 55px;
+position: absolute;
+top: 40px;
+left: 30px;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+
+}
+.eyebrow2{
+background-color: black;
+height: 10px;
+width: 55px;
+position: absolute;
+top: 40px;
+right: 30px;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+
+}
+.eye1{
+width: 50px;
+height: 30px;
+border-radius: 50%;
+background-color: white;
+position: absolute;
+top: 60px;
+right: 31px;
+border: 2px solid black;
+}
+.black{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: black;
+    position:absolute ;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.white{
+width: 10px;
+height: 10px;
+border-radius: 50%;
+background-color: white;
+position:absolute ;
+top:10px;
+left: 50%;
+transform: translateX(-50%);
+}
+.eye2{
+width: 50px;
+height: 30px;
+border-radius: 50%;
+background-color: white;
+position: absolute;
+top: 60px;
+left: 31px;
+border: 2px solid black;
+}
+.nose{
+width: 20px;
+height: 70px;
+border:2px solid black ;
+position:absolute ;
+left: 88;
+top: 60px;
+border-top: #FFE0BD;
+border-bottom-left-radius: 10px;
+border-bottom-right-radius: 10px;
+}
+.mouth{
+    width: 80px;
+    height: 25px;
+    border: 2px solid black;
+    position: absolute;
+    top: 140px;
+    left: 60px;
+    /* transform: translateX(-50%); */
+    /* border-bottom-left-radius: 250%;
+    border-bottom-right-radius: 250%;
+    border-top-left-radius: 100%;
+    border-top-right-radius: 100%; */
+    border-radius: 50% / 100%;
+    background-color: rgb(255, 0, 0);
+    
+}
+.upper{
+width: 78px;
+    height: 15px;
+    border: 2px solid black;
+    border-top-left-radius: 25%;
+    border-top-right-radius: 25%;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    background-color: white;
+    position: absolute;
+    top: 4px;
+}
+
+.neck{
+    width: 55px;
+    height: 55px;
+    background-color: #FFE0BD;
+    margin: auto;
+    border: 2px solid black;
+    z-index: 1;
+    position: absolute;
+    top:240px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-bottom-left-radius: 30%;
+    border-bottom-right-radius: 30%;
+}
+.leftear{
+    width: 50px;
+    height: 50px;
+    background-color: #FFE0BD;
+    border-radius: 50%;
+    border: 1px solid black;
+    position: absolute;
+    left: 18%;
+    top: 150px;
+    border-bottom-left-radius: 95%;
+}
+.rightear{
+    width: 50px;
+    height: 50px;
+    background-color: #FFE0BD;
+    border-radius: 50%;
+    border: 1px solid black;
+    position: absolute;
+    right: 18%;
+    top: 150px;
+    border-bottom-right-radius: 95%;
+}
+.stomach{
+width: 300px;
+height: 350px;
+background-color: rgb(240, 48, 179);
+position: absolute;
+top: 276px;
+left: 50%;
+transform: translate(-50%);
+border-bottom-left-radius: 5%;
+border-bottom-right-radius: 5%;
+border: 2px solid black;
+}
+.border{
+width: 5px;
+height: 350px;
+background-color: black;
+position: absolute;
+top: 20px;
+left: 50%;
+transform: translateX(-50%);
+}
+.pocket{
+width: 60px;
+height: 80px;
+border: 5px solid black;
+position: absolute;
+top: 100px;
+right:10% ;
+border-bottom-left-radius: 40%;
+border-bottom-right-radius: 40%; 
+}
+.but1{
+background-color: black;
+width: 20px;
+height: 20px;
+border-radius: 50%;
+position: absolute;
+top: 50px;
+right: 40%;
+}
+.but2{
+background-color: black;
+width: 20px;
+height: 20px;
+border-radius: 50%;
+position: absolute;
+top: 130px;
+right: 40%;
+}
+.but3{
+background-color: black;
+width: 20px;
+height: 20px;
+border-radius: 50%;
+position: absolute;
+top: 210px;
+right: 40%;
+}
+.but4{
+background-color: black;
+width: 20px;
+height: 20px;
+border-radius: 50%;
+position: absolute;
+top: 290px;
+right: 40%;
+}
+.left{
+width: 100px;
+height: 90px;
+background-color:  rgb(240, 48, 179);
+position: absolute;
+left: -40px;
+top: 276px;
+border: 2px solid black;
+border-right: rgb(240, 48, 179); 
+z-index: 4;
+border-top-left-radius: 20px;
+border-bottom-left-radius: 20px;
+}
+.right{
+width: 100px;
+height: 90px;
+background-color:  rgb(240, 48, 179);
+position: absolute;
+right: -40px;
+top: 276px;
+border: 2px solid black;
+border-left: rgb(240, 48, 179); 
+border-top-right-radius: 20px;
+border-bottom-right-radius: 20px;
+z-index: 5;
+}
+.lefthand{
+width: 300px;
+height: 70px;
+background-color: #FFE0BD;
+position: absolute;
+left: -70%;
+top: 286px;
+border: 2px solid black;
+
+}
+.righthand{
+width: 200px;
+height: 70px;
+background-color: #FFE0BD;
+position: absolute;
+right: -60%;
+top: 286px;
+border: 2px solid black;
+}
+.leftpam{
+width: 60px;
+height: 90px;
+background-color: #FFE0BD;
+position: absolute;
+top: 275px;
+left: -70%;
+border: 2px solid black;
+border-top-right-radius: 25%;
+/* border-bottom-left-radius: 25%; */
+border-bottom-right-radius: 25%;
+}
+.rightpam{
+width: 60px;
+height: 90px;
+background-color: #FFE0BD;
+position: absolute;
+top: 275px;
+right: -70%;
+border: 2px solid black;
+/* border-top-right-radius: 25%; */
+border-top-left-radius: 25%;
+border-bottom-left-radius: 25%;
+}
+.rightthumb{
+    width: 20px;
+    height: 40px;
+    background-color: #FFE0BD;
+    position: absolute;
+    top: 235px;
+   right: -65%;
+   border: 2px solid black;
+   border-top-left-radius: 10px;
+   border-top-right-radius: 10px;
+}
+.leftthumb{
+    width: 20px;
+    height: 40px;
+    background-color: #FFE0BD;
+    position: absolute;
+    top: 235px;
+   left: -65%;
+   border: 2px solid black;
+   border-top-right-radius: 10px;
+   border-top-left-radius: 10px;
+}
+.left1{
+   width: 60px;
+    height: 20px;
+    background-color: #FFE0BD;
+    position: absolute;
+    top: 275px;
+   left: -85%;
+   border: 2px solid black;
+   border-top-left-radius: 10px;
+   border-bottom-left-radius: 10px;
+}
+.left2{
+   width: 80px;
+    height: 20px;
+    background-color: #FFE0BD;
+    position: absolute;
+    top: 295px;
+   left: -90%;
+   border: 2px solid black;
+   border-top-left-radius: 10px;
+   border-bottom-left-radius: 10px;
+}
+.left3{
+   width: 70px;
+    height: 20px;
+    background-color: #FFE0BD;
+    position: absolute;
+    top: 315px;
+   left: -88%;
+   border: 2px solid black;
+   border-top-left-radius: 10px;
+   border-bottom-left-radius: 10px;
+}
+.left4{
+   width: 50px;
+    height: 20px;
+    background-color: #FFE0BD;
+    position: absolute;
+    top: 335px;
+   left: -83%;
+   border: 2px solid black;
+   border-top-left-radius: 10px;
+   border-bottom-left-radius: 10px;
+}
+.right1{
+   width: 60px;
+    height: 20px;
+    background-color: #FFE0BD;
+    position: absolute;
+    top: 275px;
+   right: -85%;
+   border: 2px solid black;
+   border-top-right-radius: 10px;
+   border-bottom-right-radius: 10px;
+}
+.right2{
+   width: 80px;
+    height: 20px;
+    background-color: #FFE0BD;
+    position: absolute;
+    top: 295px;
+   right: -90%;
+   border: 2px solid black;
+   border-top-right-radius: 10px;
+   border-bottom-right-radius: 10px;
+}
+.right3{
+   width: 70px;
+    height: 20px;
+    background-color: #FFE0BD;
+    position: absolute;
+    top: 315px;
+    right: -88%;
+   border: 2px solid black;
+   border-top-right-radius: 10px;
+   border-bottom-right-radius: 10px;
+}
+.right4{
+   width: 50px;
+    height: 20px;
+    background-color: #FFE0BD;
+    position: absolute;
+    top: 335px;
+    right: -83%;
+   border: 2px solid black;
+   border-top-right-radius: 10px;
+   border-bottom-right-radius: 10px;
+}
+
+.belt{
+    width: 300px;
+    height: 20px;
+    background-image: repeating-linear-gradient(brown);
+    position: absolute;
+    top: 628px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.locket{
+    width:55px;
+    height: 20px;
+    background-color: silver;
+    border: 2px solid black;
+    border-top: silver;
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.rightleg{
+    width: 150px;
+    height: 200px;
+    background-color: rgb(118, 118, 175);
+    border: 2px solid black;
+    position: absolute;
+    top:650px;
+    left:49.7%;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    z-index: 8;
+}
+.leftleg{
+    width: 150px;
+    height: 200px;
+    background-color: rgb(118, 118, 175);
+    border: 2px solid black;
+    position: absolute;
+    top:650px;
+    right:49.7%;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    z-index: 7;
+}
+.leftleg1{
+    width: 100px;
+    height: 350px;
+    background-color: #FFE0BD;
+    border: 2px solid black;
+    position: absolute;
+    top:850px;
+    right:57%;
+}
+.rightleg1{
+    width: 100px;
+    height: 350px;
+    background-color: #FFE0BD;
+    border: 2px solid black;
+    position: absolute;
+    top:850px;
+    left:57%;
+}
+.leftsoc{
+    width: 110px;
+    height: 200px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: -8%;
+    border: 1px solid black;
+    border-bottom: 1px solid white;
+}
+.rightsoc{
+    width: 110px;
+    height: 200px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    left: -8%;
+    border: 1px solid black;
+    border-bottom: 1px solid white;
+}
+.leftborder{
+    width: 110px;
+    height: 30px;
+    background-color: red;
+    position: absolute;
+    top: 30px;
+    left: -5%;
+    border: 1px solid black;
+    border-right: 1px solid red;
+}
+.rightborder{
+    width: 110px;
+    height: 30px;
+    background-color: red;
+    position: absolute;
+    top: 30px;
+    right: -3%;
+    border: 1px solid black;
+    border-left: 1px solid red;
+}
+.leftshoe{
+    width: 200px;
+    height: 70px;
+    background-color: rgb(240, 48, 179);
+    position: absolute;
+    top: 1208px;
+    left: -7%;
+    border: 2px solid black;
+    border-top-left-radius: 50%;
+    border-bottom-left-radius: 25%;
+
+}
+.rightshoe{
+    width: 200px;
+    height: 70px;
+    background-color:   rgb(240, 48, 179);
+    position: absolute;
+    top: 1208px;
+    right: -6%;
+    border: 2px solid black;
+    border-top-right-radius: 50%;
+    border-bottom-right-radius: 25%;
+
+}

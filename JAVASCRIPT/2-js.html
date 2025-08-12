@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <script>
+            var c=0;
+            var p=0;
+            var r;
+            var x=[24,33,35,45,67]
+            x.map(ele => {
+                p=p+ele;
+                if(ele>=30)
+                    {
+                        c++;
+                    }
+            })
+            let l=x.length;
+            let per=p/l;
+            r=per.toFixed(2);
+            if(c==l)
+            {
+                console.log("pass"+" "+r+"%");
+            }
+           else{
+            console.log("fail"+" "+r+"%");
+           }
+        </script>
+    </head>
+   
+</html>

@@ -1,0 +1,155 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.solarsystem{
+    position: relative;
+}
+.sun{
+    border: 2px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.nepton,.uranus,.saturn,.jupiter,.mars,.earth,.venus,.mercury
+{
+    border: 2px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    animation-name: myanimation;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    
+}
+.nepton{
+    width: 1100px;
+    height: 1100px;
+    animation-duration: 20s;
+}
+.uranus{
+    width: 1000px;
+    height: 1000px;
+    animation-duration: 15s;
+}
+.saturn{
+    width: 900px;
+    height: 900px;
+    animation-duration: 35s;
+}
+.jupiter{
+    width: 800px;
+    height: 800px;
+    animation-duration: 25s;
+}
+.mars{
+    width: 700px;
+    height: 700px;
+    animation-duration: 30s;
+}
+.earth{
+    width: 600px;
+    height: 600px;
+    animation-duration: 20s;
+}
+.venus{
+    width: 500px;
+    height: 500px;
+    animation-duration: 15s;
+}
+.mercury{
+    width: 400px;
+    height: 400px;
+    animation-duration: 15s;
+}
+.sun{
+    width: 200px;
+    height: 200px;
+    background-image: repeating-linear-gradient(red);
+    box-shadow: 0px 0px 25px 10px red;
+}
+.planet1 img{
+    width: 10%;
+    height: 10%;
+    object-fit: cover;
+    position: absolute;
+    bottom: 0;
+    left: 20%;
+    transform: translate(-50%,-50%);
+   
+}
+.planet2 img{
+    width: 10%;
+    height: 10%;
+    object-fit: cover;
+    position: absolute;
+    top: 250;
+    left: 5%;
+    transform: translate(-50%,-50%);
+    
+}
+.planet3 img{
+    width: 10%;
+    height: 10%;
+    object-fit: cover;
+    position: absolute;
+    top: 10;
+    left: 45%;
+    transform: translate(-50%,-50%);
+}
+.planet4 img{
+    width: 10%;
+    height: 10%;
+    object-fit: cover;
+    position: absolute;
+    top: 250;
+    right: -6%;
+    transform: translate(-50%,-50%);
+}
+.planet5 img{
+    width: 10%;
+    height: 10%;
+    object-fit: cover;
+    position: absolute;
+    bottom: 250;
+    left: 100%;
+    transform: translate(-50%,-50%);
+}
+.planet6 img{
+    width: 10%;
+    height: 10%;
+    object-fit: cover;
+    position: absolute;
+    bottom: -50;
+    left: 45%;
+    transform: translate(-50%,-50%);
+}
+.planet7 img{
+    width: 10%;
+    height: 10%;
+    object-fit: cover;
+    position: absolute;
+    top: 300;
+    left: 0%;
+    transform: translate(-50%,-50%);
+}
+.planet8 img{
+    width: 10%;
+    height: 10%;
+    object-fit: cover;
+    position: absolute;
+    top: 40;
+    left: 80%;
+    transform: translate(-50%,-50%);
+}
+@keyframes myanimation {
+from { transform: translate(-50%, -50%) rotate(0deg); }
+to   { transform: translate(-50%, -50%) rotate(360deg); }
+}

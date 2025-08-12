@@ -1,0 +1,27 @@
+.para{
+    Color:rgb(255,0,0);
+}
+.para-1{
+    color: hsl(0, 86%, 42%);
+}
+.para-2{
+    color:hsl(0, 83%, 49%);
+}
+.para-3{
+    color: #ff2555;
+}
+.para-4{
+    color: #ff5050;
+}
+.name{
+    color: #0000ff;
+}
+.name-1{
+    color: hsl(253, 68%, 22%);
+}
+.name-2{
+    color: hsl(253, 72%, 50%);
+}
+.name-3{
+    color: rgb(0,90,255);
+}

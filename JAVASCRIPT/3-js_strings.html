@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <script>
+            var s=" Adarsha ";
+            console.log(s.length);
+            console.log(s.toUpperCase());
+            console.log(s.toLowerCase());
+            console.log(s.indexOf("a"));
+            console.log(s.lastIndexOf("a"));
+            console.log(s.replace("A","H"));
+            console.log(s.replaceAll("a","h"));
+            var str="t,h,u,b";
+            console.log(str.split(","));
+            console.log(s.trim());
+
+            var d={};
+            d[36]=360,
+            d["thub"]=99,
+            d.adarsha=2,
+            d[99]=66
+            console.log(d);
+            console.log(delete d[36]);
+            console.log(Object.keys(d));
+            console.log(Object.values(d));
+            console.log(Object.entries(d));
+            Object.entries(d).map(ele=>{
+                // console.log(ele);
+                console.log("KEY:",ele[0],"VALUE:",ele[1]);
+            })
+
+            d = {
+                    99:2,
+                    "thub":100,
+                "start":function(){
+                console.log(d.start);
+                 }
+            }
+
+
+
+
+            var f=new Date();
+            console.log(f);
+            console.log("Date:",f.getDate());
+            console.log("Year:",f.getFullYear());
+            console.log("Hour:",f.getHours());
+            console.log("Minutes:",f.getMinutes());
+            console.log("MilliSeconds:",f.getMilliseconds());
+            console.log("Seconds:",f.getSeconds());
+            console.log("Time:",f.getTime())
+            console.log("TmiZone:",f.getTimezoneOffset());
+        </script>
+    </head>
+</html>

@@ -1,0 +1,12 @@
+.para{
+    letter-spacing: 15px;
+}
+.para-1{
+    word-spacing: 20px;
+}
+.para-2{
+    line-height:45px;
+}
+.para-3{
+    text-indent: 100px;
+}

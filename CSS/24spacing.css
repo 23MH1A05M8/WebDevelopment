@@ -1,0 +1,25 @@
+.My_div{
+    
+    border: 5px solid red;
+    font-size: 50px;
+    /* padding-top: 40px;
+    padding-left: 30px;
+    padding-bottom: 10px;
+    padding-right: 40px; */
+    /* padding: 10px 30px 50px 70px; */
+    padding: 10px 30px ;
+
+}
+
+.first_division{
+    width: 200px;
+    height: 200px;
+    border: 5px solid red;
+    /* margin-bottom: 30px; */
+}
+.second_division{
+    margin-top: 30px;
+    width: 200px;
+    height: 200px;
+    border: 5px solid red;
+}

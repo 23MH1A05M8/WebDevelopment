@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    width: 100%;
+    height: 100svh;
+    display: flex;
+    flex-direction: column;
+    background-color: silver;
+}
+.head{
+    width: 100%;
+    height: 70px;
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* position: fixed; */
+}
+ .icon{
+    margin: 3px;
+} 
+.searchbar{
+    margin: 15px;
+    width: 50%;
+    height: 40px;
+    /* border: 1px solid red; */
+    background-color: #F0F5FF;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border-radius: 10px;
+}
+.symbol{
+    margin: 7px;
+    /* border: 1px solid red; */
+    color:  rgb(90, 87, 87);
+}
+.mat{
+    margin: 7px;
+    /* border: 1px solid red; */
+    /* width: 80%; */
+    color: gray;
+}
+.login,.cart,.seller{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 7px;
+    /* border: 1px solid red; */
+}
+
+.person,.s,.mat1,.mat2{
+    margin: 7px ;
+    /* border: 1px solid red; */
+}
+.card{
+    margin: 2%;
+    width: 96%;
+    height: 600px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    /* border: 2px solid black; */
+}
+ .card1,.card2,.card3{
+    /* border: 2px solid black; */
+    background-color: white;
+}
+.card1{
+    margin: 0px 7.5px 0px 15px;
+}
+.card2{
+    margin: 0px 7.5px 0px 7.5px;
+}
+.card3{
+    margin: 0px 15px 0px 7.5 ;
+    /* background-color: #E9DDCF; */
+    background-image: url("fashion.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.head1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 10px;
+    height: 80px;
+    /* border: 1px solid black; */
+    color: black;
+}
+.gre{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 15px;
+    height:15px;
+    border:1px solid blue;
+    border-radius: 50%;
+    background-color: blue;
+    
+}
+.products{
+    margin: 0px 10px 10px 10px;
+    height: 470px;
+    /* border: 2px sol
+    id black; */
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,1fr);
+}
+.pro1,.pro2,.pro3,.pro4{
+    /* background-color: silver; */
+    border: 1px solid rgb(252, 248, 248);
+    border-radius: 5px;
+    box-shadow: 0px 0px 2px ;
+}
+.pro1{
+ margin: 5px 2.5px 2.5px 5px ;
+ 
+}
+.pro2{
+    margin: 5px 5px 2.5px 2.5px ;
+}
+.pro3{
+    margin: 2.5px 2.5px 5px 5px ;
+}
+.pro4{
+    margin: 2.5px 5px 5px 2.5px ;
+} 
+.pro1a,.pro2a,.pro3a,.pro4a,.pro5a,.pro6a,.pro7a,.pro8a{
+    margin: 5%;
+    /* border: 1px solid red; */
+    height: 60%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.pro1a{
+    background-image: url("facewash.jpg");
+}
+.pro2a{
+    background-image: url("hair.jpg");
+}
+.pro3a{
+    background-image: url("claw.jpg");
+}
+.pro4a{
+    background-image: url("soap.jpg");
+}
+.pro5a{
+    background-image:url("slippers.jpg") ;
+}
+.pro6a{
+    background-image: url("tshirt.jpg");
+}
+.pro7a{
+    background-image: url("shirt.jpg");
+}
+.pro8a{
+    background-image: url("saree.jpg");
+}
+.matter{
+    margin: 0% 5% 5% 5%;
+    /* border: 1px solid red; */
+    height: 25%;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+.matter1,.matter2{
+    /* border: 1px solid red; */
+    height: 46%;
+    width: 96%;
+}
+.matter1{
+    color: rgb(58, 57, 57);
+}
+.matter2{
+    color: #0b9630;
+}
+.needs{
+    margin: 15% 10% 0% 10%;
+    width: 80%;
+    height: 35%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    /* border: 1px solid red; */
+}
+.shop{
+    /* border: 1px solid red; */
+    color: #386f5a;
+    font-size: 20px;
+    font-weight: bold;
+}
+.latest{
+    padding: 5px;
+    color: gray;
+    font-size: 15px;
+    /* border: 1px solid red; */
+}
+.button{
+    width: 30%;
+    height: 15%;
+    border: 1px solid #386f5a;
+    color: white;
+    font-size: 18px;
+    background-color: #386f5a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media  (max-width: 1180px) {
+    .card {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 1fr 1fr;
+    }
+
+    .card3 {
+        grid-column: span 2;
+        height: 600px;
+        width: 95%;
+        margin: 15px 15px 0px 15px ;
+        background-image: url("fashion.jpg");
+         background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    .shop{
+        font-size: 25px;
+    }
+    .latest{
+        font-size: 20px;
+    }
+    .button{
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 768px) {
+    .card {
+        display: flex;
+        flex-direction: column;
+        gap: 15px; /* spacing between cards */
+        align-items: center;
+    }
+
+    .card1, .card2, .card3 {
+        width: 95%;
+        height: auto;
+    }
+
+    .card3 {
+        height: 600px;
+        background-size: cover;
+    }
+}

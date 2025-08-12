@@ -1,0 +1,13 @@
+.para{
+    text-align: right;
+}
+.para-1{
+    text-align: center;
+}
+.para-2{
+    text-align: justify;
+}
+.para-3{
+    text-align-last: right;
+    direction: ltr;
+}

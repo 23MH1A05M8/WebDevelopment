@@ -1,0 +1,9 @@
+.para{
+    text-transform: uppercase;
+}
+.para-1{
+    text-transform: capitalize;
+}
+.para-2{
+    text-transform: lowercase;
+}

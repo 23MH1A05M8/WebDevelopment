@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Visiting Card</title>
+  <style>
+    
+    .card {
+        background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+      width: 350px;
+      border-radius: 15px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+      overflow: hidden;
+      text-align: center;
+      padding: 25px 20px;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    }
+
+    .profile-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #4A90E2;
+      margin-bottom: 15px;
+      background: #eee;
+    }
+
+    .name {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #222;
+    }
+
+    .role {
+      color: #555;
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .info {
+      font-size: 1rem;
+      margin: 6px 0;
+      color: #444;
+    }
+
+    .info a {
+      color: #4A90E2;
+      text-decoration: none;
+    }
+    .info a:hover {
+      text-decoration: underline;
+    }
+
+    .links {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .links a {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      font-size: 1rem;
+      color: #4A90E2;
+      text-decoration: none;
+      padding: 6px 12px;
+      border: 1.8px solid #4A90E2;
+      border-radius: 30px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    .links a:hover {
+      background-color: #4A90E2;
+      color: white;
+    }
+
+    .tagline {
+      margin-top: 18px;
+      font-style: italic;
+      color: #666;
+      font-weight: 500;
+    }
+
+    .skills {
+      margin-top: 14px;
+      font-size: 1rem;
+      color: #333;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="https://via.placeholder.com/100" alt="Profile" class="profile-img" />
+    <div class="name">Kunisetty Hadassa</div>
+    <div class="role">B.Tech CSE Student</div>
+    <div class="info">📞 +91-XXXXXXXXXX</div>
+    <div class="info">📧 <a href="mailto:yourname@example.com">yourname@example.com</a></div>
+    <div class="info">🏫 Aditya College of Engineering and Technology</div>
+
+    <div class="links">
+      <a href="https://linkedin.com/in/yourname" target="_blank" rel="noopener noreferrer">🔗 LinkedIn</a>
+      <a href="https://instagram.com/yourname" target="_blank" rel="noopener noreferrer">📸 Instagram</a>
+      <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">🐙 GitHub</a>
+      <a href="https://twitter.com/yourname" target="_blank" rel="noopener noreferrer">🐦 Twitter</a>
+    </div>
+
+    <div class="tagline">Aspiring Software Engineer</div>
+    <div class="skills">Skills: Java, Python, HTML, CSS</div>
+  </div>
+</body>
+</html>

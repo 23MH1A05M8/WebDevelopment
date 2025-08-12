@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Visiting Card</title>
+  <style>
+    body {
+      background: #e0e7ff;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: linear-gradient(135deg, #4f46e5, #06b6d4);
+      color: white;
+      width: 380px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      padding: 25px;
+      position: relative;
+      overflow: hidden;
+    }
+    .profile-pic {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid white;
+      object-fit: cover;
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .name {
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .role {
+      font-size: 14px;
+      margin-top: 2px;
+    }
+    .info {
+      margin-top: 20px;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .info i {
+      margin-right: 10px;
+    }
+    .footer {
+      margin-top: 15px;
+      font-size: 12px;
+      color: #f0f9ff;
+      font-style: italic;
+    }
+    .decor {
+      position: absolute;
+      right: 20px;
+      top: 20px;
+      height: 40px;
+      width: 2px;
+      background: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="top">
+      <img src="./thubphoto.jpg" alt="Your Photo" class="profile-pic" />
+      <div>
+        <div class="name">Kunisetty Hadassa</div>
+        <div class="role">B.Tech CSE (2nd Year)</div>
+        <div class="role">Aditya College of Engineering & Tech</div>
+      </div>
+    </div>
+
+    <div class="info">
+      <div><i>📞</i> +91-XXXXXXXXXX</div>
+      <div><i>📧</i> hadassa@email.com</div>
+      <div><i>📍</i> Manyapuratla, Nathavaram, Andhra Pradesh</div>
+      <div><i>🎯</i> Aspiring Software Engineer</div>
+    </div>
+    
+    <div class="footer"><hr>
+      “Focused, Passionate & Ready to Learn”
+    </div>
+  </div>
+</body>
+</html>

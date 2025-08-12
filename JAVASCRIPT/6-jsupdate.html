@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="6-jsupdate.css">
+        
+    </head>
+    <body>
+        <div class="demo"></div>
+        <button onclick="fun()">Change</button>
+        <script>
+            function fun(){
+
+                // document.getElementsByClassName("demo")[0]
+               var col= document.getElementsByClassName("demo")[0].style="background-color:green"
+               if(curcol='blue')
+               {
+                 document.getElementsByClassName("demo")[0].style="background-color:green"
+               }
+              if(curcol=='green')
+               {
+                document.getElementsByClassName("demo")[0].style="background-color:blue"
+               }
+            }
+        </script>
+    </body>
+</html>
